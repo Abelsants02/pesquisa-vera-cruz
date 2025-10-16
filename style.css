@@ -1,0 +1,102 @@
+/* Estilos gerais */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #FFFFFF;
+  color: #004AAD;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  background-color: #E8EEF5;
+  padding: 2rem 1rem;
+}
+
+header img {
+  width: 180px;
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 1rem;
+  color: #004AAD;
+  margin-top: 0.5rem;
+}
+
+/* Container dos cards */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Estilo dos cards */
+.card {
+  background-color: #E8EEF5;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #004AAD;
+  margin-bottom: 1rem;
+}
+
+/* Botão */
+.card a {
+  display: inline-block;
+  background-color: #004AAD;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.card a:hover {
+  background-color: #003680;
+}
+
+/* Rodapé */
+footer {
+  background-color: #004AAD;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+  .card {
+    padding: 1.2rem;
+  }
+}
